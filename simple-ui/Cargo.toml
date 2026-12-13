@@ -26,4 +26,4 @@ windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_System_
 
 # Reason: tests check every icon codepoint exists in the embedded font cmap.
 [dev-dependencies]
-ttf-parser = { version = "0.25", default-features = false }
+ttf-parser = { version = "0.25", default-features = false, features = ["std"] }
