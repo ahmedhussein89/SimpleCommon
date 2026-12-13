@@ -1,6 +1,6 @@
 # SimpleCommon
 
-Shared code for the Simple series apps (see `../RULES.md`). Crates: `simple-theme` (palette, ANSI16, spacing and font scale, optional iced/ratatui adapters) and `simple-ui` (process CPU/RSS, `--budget` JSON report, window icon; feature `icon`).
+Shared code for the Simple series apps (see `docs/RULES.md`). Crates: `simple-theme` (palette, ANSI16, spacing and font scale, optional iced/ratatui adapters) and `simple-ui` (process CPU/RSS, `--budget` JSON report, window icon; feature `icon`).
 
 ## Rule
 
@@ -24,4 +24,4 @@ App CI checks out both repos side by side.
 - `cargo fmt --all --check`
 - `cargo clippy --workspace --all-targets --all-features -- -D warnings`
 - `cargo test --workspace --all-features`
-- `scripts/series-check.cmd` (or `python scripts/series_check.py`): static check of every repo against RULES.md; exit 1 on FAIL.
+- `scripts/series-check.cmd` (or `python scripts/series_check.py`): static check of every repo against docs/RULES.md; exit 1 on FAIL.

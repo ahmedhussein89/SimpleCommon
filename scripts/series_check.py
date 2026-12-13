@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""series-check: static checks of the mechanical rules in SimpleSeries/RULES.md.
+"""series-check: static checks of the mechanical rules in SimpleSeries/SimpleCommon/docs/RULES.md.
 
 Usage: series_check.py [repo ...]   (default: all repos). Exit 1 on any FAIL.
 Add a rule: write `def chk_x(r): return PASS/FAIL/WARN/SKIP, "msg"` and add one line to CHECKS.

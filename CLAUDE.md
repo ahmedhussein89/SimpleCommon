@@ -1,4 +1,4 @@
-Series rules: ../RULES.md (read first)
+Series rules: docs/RULES.md (read first)
 
 # SimpleCommon
 
@@ -25,4 +25,4 @@ Series rules: ../RULES.md (read first)
 - No default features and no default deps; UI toolkits stay behind features.
 - Palette values are 0xRRGGBB; DARK is the default look and must not change app visuals silently.
 - Apps depend via `path = "../SimpleCommon/<crate>"`.
-- Run `scripts/series-check.cmd` / `python scripts/series_check.py` to verify all repos against RULES.md.
+- Run `scripts/series-check.cmd` / `python scripts/series_check.py` to verify all repos against docs/RULES.md.
