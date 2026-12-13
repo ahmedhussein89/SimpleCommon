@@ -1,0 +1,18 @@
+[package]
+name = "simple-theme"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+description = "Shared palette, spacing and font scale for the Simple series"
+
+[lints]
+workspace = true
+
+[features]
+default = []
+iced = ["dep:iced"]
+ratatui = ["dep:ratatui"]
+
+[dependencies]
+iced = { version = "0.14", default-features = false, features = ["thread-pool"], optional = true }
+ratatui = { version = "0.30", default-features = false, optional = true }
