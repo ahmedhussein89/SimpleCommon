@@ -14,5 +14,5 @@ iced = ["dep:iced"]
 ratatui = ["dep:ratatui"]
 
 [dependencies]
-iced = { version = "0.14", default-features = false, features = ["thread-pool"], optional = true }
+iced = { version = "0.14", default-features = false, features = ["thread-pool", "x11", "wayland"], optional = true }
 ratatui = { version = "0.30", default-features = false, optional = true }

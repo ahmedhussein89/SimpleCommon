@@ -16,7 +16,7 @@ icon = ["dep:iced", "dep:image"]
 icons = ["dep:iced", "dep:simple-theme"]
 
 [dependencies]
-iced = { version = "0.14", default-features = false, features = ["thread-pool"], optional = true }
+iced = { version = "0.14", default-features = false, features = ["thread-pool", "x11", "wayland"], optional = true }
 simple-theme = { path = "../simple-theme", optional = true }
 image = { version = "0.25", default-features = false, features = ["png"], optional = true }
 
