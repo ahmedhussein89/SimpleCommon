@@ -12,7 +12,7 @@ Series rules: docs/RULES.md (read first)
 
 ## Architecture
 - simple-theme: Palette (DARK/LIGHT), ANSI16, space/font scales, `rgb()`; features `iced` and `ratatui` add color/theme adapters.
-- simple-ui: `platform` (process CPU time, peak RSS, `default_wgpu_backend()`; the only `unsafe`, with `// SAFETY:`), `budget` (`--budget` measuring: `REDRAWS`, `Mark`, `first_paint`, `Report::json`, `start(secs, reset, extras)`; apps add their own JSON fields between `first_paint_ms` and `redraws`), feature `icon` (`window_icon(png_bytes)`).
+- simple-ui: `platform` (process CPU time, peak RSS, `default_wgpu_backend()`; the only `unsafe`, with `// SAFETY:`), `budget` (`--budget` measuring: `REDRAWS`, `Mark`, `first_paint`, `Report::json`, `start(secs, reset, extras)`; apps add their own JSON fields between `first_paint_ms` and `redraws`), feature `icon` (`window_icon(png_bytes)`), feature `icons` (embedded Material Symbols subset: `Icon`, `icon`, `icon_sized`, `FONT_BYTES`, `FONT`).
 - Used by SimpleVideoPlayer, SimpleImageViewer (platform, budget, icon) and SimpleVideoRecording (budget only).
 
 ## Next extraction candidate

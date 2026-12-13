@@ -2,6 +2,8 @@
 pub mod budget;
 #[cfg(feature = "icon")]
 mod icon;
+#[cfg(feature = "icons")]
+pub mod icons;
 pub mod platform;
 
 #[cfg(feature = "icon")]

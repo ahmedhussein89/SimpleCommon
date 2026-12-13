@@ -1758,6 +1758,8 @@ version = "0.1.0"
 dependencies = [
  "iced",
  "image",
+ "simple-theme",
+ "ttf-parser",
  "windows-sys 0.61.2",
 ]
 

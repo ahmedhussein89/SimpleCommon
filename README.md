@@ -1,6 +1,6 @@
 # SimpleCommon
 
-Shared code for the Simple series apps (see `docs/RULES.md`). Crates: `simple-theme` (palette, ANSI16, spacing and font scale, optional iced/ratatui adapters) and `simple-ui` (process CPU/RSS, `--budget` JSON report, window icon; feature `icon`).
+Shared code for the Simple series apps (see `docs/RULES.md`). Crates: `simple-theme` (palette, ANSI16, spacing and font scale, optional iced/ratatui adapters) and `simple-ui` (process CPU/RSS, `--budget` JSON report, window icon; feature `icon`; Material Symbols icon set; feature `icons`).
 
 ## Rule
 
@@ -18,6 +18,17 @@ simple-theme = { path = "../SimpleCommon/simple-theme", features = ["iced"] }   
 ```
 
 App CI checks out both repos side by side.
+
+### Icons (feature `icons`)
+
+One embedded, subsetted Material Symbols Outlined font (5 KB, Apache-2.0). Load it once, then use `icon(Icon::Play)` or `icon_sized(Icon::Play, 20.0)` (iced `Text`, `simple_theme::font::TITLE` by default):
+
+```rust
+iced::application(new, update, view).font(simple_ui::icons::FONT_BYTES)
+// button(simple_ui::icons::icon(Icon::Play)).on_press(Msg::Play)
+```
+
+Glyph list, source, version and regeneration steps: `simple-ui/assets/README.md`; the enum is in `simple-ui/src/icons.rs`.
 
 ## Commands
 

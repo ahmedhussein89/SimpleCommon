@@ -60,6 +60,7 @@
   - Ctrl+Q: quit
   - Arrows: navigate
   - Ctrl+Z / Ctrl+Y: undo / redo, where applicable
+- Toolbar actions use `simple_ui::icons` (icon + tooltip with label and key hint); text-only buttons are for rare actions.
 - Status bar at the bottom. Errors go in the status bar, not modals.
 - Confirm only destructive actions.
 - CLI shape: `sX [path]`, with `--help` and `--version`.
