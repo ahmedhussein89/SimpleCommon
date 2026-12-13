@@ -24,3 +24,4 @@ App CI checks out both repos side by side.
 - `cargo fmt --all --check`
 - `cargo clippy --workspace --all-targets --all-features -- -D warnings`
 - `cargo test --workspace --all-features`
+- `scripts/series-check.cmd` (or `python scripts/series_check.py`): static check of every repo against RULES.md; exit 1 on FAIL.
