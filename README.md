@@ -1,6 +1,6 @@
 # SimpleCommon
 
-Shared code for the Simple series apps (see `../RULES.md`). Currently one crate: `simple-theme` (palette, ANSI16, spacing and font scale, optional iced/ratatui adapters).
+Shared code for the Simple series apps (see `../RULES.md`). Crates: `simple-theme` (palette, ANSI16, spacing and font scale, optional iced/ratatui adapters) and `simple-ui` (process CPU/RSS, `--budget` JSON report, window icon; feature `icon`).
 
 ## Rule
 
@@ -12,6 +12,7 @@ Sibling checkout, path dependency in the app's `Cargo.toml`:
 
 ```toml
 simple-theme = { path = "../SimpleCommon/simple-theme" }
+simple-ui = { path = "../SimpleCommon/simple-ui", features = ["icon"] }
 # with adapters:
 simple-theme = { path = "../SimpleCommon/simple-theme", features = ["iced"] }   # or "ratatui"
 ```
