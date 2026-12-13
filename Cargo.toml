@@ -1,5 +1,5 @@
 [workspace]
-members = ["simple-theme"]
+members = ["simple-theme", "simple-ui"]
 resolver = "3"
 
 [workspace.package]

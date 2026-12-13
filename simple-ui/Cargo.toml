@@ -1,0 +1,22 @@
+[package]
+name = "simple-ui"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+description = "Shared GUI plumbing for the Simple series: process measurement, --budget report, window icon"
+
+[lints]
+workspace = true
+
+[features]
+default = []
+# Reason: `window_icon` decodes the app's PNG into an iced window icon.
+icon = ["dep:iced", "dep:image"]
+
+[dependencies]
+iced = { version = "0.14", default-features = false, features = ["thread-pool"], optional = true }
+image = { version = "0.25", default-features = false, features = ["png"], optional = true }
+
+# Reason: process CPU time and peak RSS on Windows (the only unsafe, in `platform`).
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_System_ProcessStatus", "Win32_System_Threading"] }
